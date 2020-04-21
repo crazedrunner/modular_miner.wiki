@@ -3,7 +3,7 @@
 Dr. Fizzlestick is proud to announce his latest creation of supreme brilliance and unparalleled ingenuity.
 
 Blocks:
-* Minor Multi-blocks:
+* Miner Multi-blocks:
   * Marvelous Miner
   * Insightful Sensor
   * Rotational Motivator

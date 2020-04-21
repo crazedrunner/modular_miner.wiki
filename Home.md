@@ -12,10 +12,10 @@ Blocks:
   * Marvelous Miner
   * Insightful Sensor
   * Rotational Motivator
-  * Internal Item Holdation Cell
-  * Item Ejectorator
+  * Holdation Cell
+  * Ejectorator
   * Velocipedic Generator
-  * Energy Recepticator
+  * Energetic Recepticator
   * Indefatigable Capacitor
 
 * Machines:
